@@ -414,8 +414,8 @@ head:
 
 <div class="pricing-card">
   <div class="pricing-title"><span style="color: red;">秒秒云</span></div>
-  <div class="pricing-price">9.00 <span class="pricing-unit">每月</span></div>
-  <a href="https://c.jichangs.com/llgjc" target="_blank" rel="nofollow" class="buy-button">
+  <div class="pricing-price">6.00 <span class="pricing-unit">每月</span></div>
+  <a href="https://c.jichangs.com/miaomiaoyun" target="_blank" rel="nofollow" class="buy-button">
     <i class="icon-cart"></i> 立即订阅
   </a>
     
